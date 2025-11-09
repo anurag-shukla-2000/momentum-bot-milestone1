@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Momentum Bot - LIVE TRADING</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 50%, #16213e 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .header h1 {
+            font-size: 2.5em;
+            background: linear-gradient(45deg, #00ff88, #00ccff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+        .header .subtitle {
+            color: #8899aa;
+            font-size: 1.1em;
+        }
+        .tabs {
+            display: flex;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 5px;
+            margin-bottom: 20px;
+        }
+        .tab {
+            padding: 12px 24px;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            font-weight: 600;
+        }
+        .tab.active {
+            background: linear-gradient(45deg, #00ff88, #00ccff);
+            color: #0c0c0c;
+        }
+        .tab-content {
+            display: none;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .control-group {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .control-title {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #00ccff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .slider-container {
+            margin-bottom: 15px;
+        }
+        .slider-label {
+            display: flex;
+            justify-content: between;
+            margin-bottom: 8px;
+        }
+        .slider-value {
+            color: #00ff88;
+            font-weight: bold;
+        }
+        input[type="range"] {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: rgba(255, 255, 255, 0.1);
+            outline: none;
+        }
+        .toggle-switch {
+            position: relative;
+            display: inline-block;
+            width: 50px;
+            height: 24px;
+        }
+        .toggle-switch input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+        .toggle-slider {
+            position: absolute;
+            cursor: pointer;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #ccc;
+            transition: .4s;
+            border-radius: 24px;
+        }
+        .toggle-slider:before {
+            position: absolute;
+            content: "";
+            height: 16px;
+            width: 16px;
+            left: 4px;
+            bottom: 4px;
+            background-color: white;
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .toggle-slider {
+            background: linear-gradient(45deg, #00ff88, #00ccff);
+        }
+        input:checked + .toggle-slider:before {
+            transform: translateX(26px);
+        }
+        .button {
+            background: linear-gradient(45deg, #00ff88, #00ccff);
+            color: #0c0c0c;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 5px;
+        }
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 255, 136, 0.3);
+        }
+        .button.secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+        .results {
+            margin-top: 20px;
+        }
+        .trade-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid #00ff88;
+        }
+        .trade-card.rejected {
+            border-left-color: #ff4444;
+        }
+        .trade-symbol {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #00ff88;
+        }
+        .trade-card.rejected .trade-symbol {
+            color: #ff4444;
+        }
+        .status-indicator {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+        .status-connected {
+            background: #00ff88;
+            box-shadow: 0 0 10px #00ff88;
+        }
+        .status-disconnected {
+            background: #ff4444;
+        }
+        .broker-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+        .form-group label {
+            margin-bottom: 5px;
+            color: #8899aa;
+        }
+        .form-group input {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+        }
+        .live-trade-badge {
+            background: linear-gradient(45deg, #ff4444, #ffaa00);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 QUANTUM MOMENTUM BOT</h1>
+            <div class="subtitle">Professional Breakout Trading with Live Execution</div>
+            <div id="brokerStatus" style="margin-top: 10px;">
+                <span class="status-indicator status-disconnected"></span>
+                Broker: Disconnected
+            </div>
+        </div>
+
+        <div class="tabs">
+            <div class="tab active" onclick="switchTab('trading')">🎯 Trading</div>
+            <div class="tab" onclick="switchTab('broker')">🔗 Broker Setup</div>
+            <div class="tab" onclick="switchTab('results')">📊 Results</div>
+        </div>
+
+        <!-- Trading Tab -->
+        <div id="trading" class="tab-content active">
+            <div class="control-group">
+                <div class="control-title">📈 Signal Filters</div>
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Minimum Relative Volume:</span>
+                        <span class="slider-value" id="rvolValue">2.0x</span>
+                    </div>
+                    <input type="range" id="minRvol" min="1" max="10" step="0.1" value="2.0" oninput="updateSlider('rvol', this.value)">
+                </div>
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Minimum Percentage Gain:</span>
+                        <span class="slider-value" id="gainValue">5%</span>
+                    </div>
+                    <input type="range" id="minGain" min="1" max="20" step="0.5" value="5" oninput="updateSlider('gain', this.value)">
+                </div>
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Maximum Float (Millions):</span>
+                        <span class="slider-value" id="floatValue">500M</span>
+                    </div>
+                    <input type="range" id="maxFloat" min="10" max="1000" step="10" value="500" oninput="updateSlider('float', this.value)">
+                </div>
+                <div style="display: flex; align-items: center; gap: 10px; margin-top: 15px;">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="requireNHOD" checked onchange="updateToggle('nhod', this.checked)">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <span>Require New High of Day (NHOD)</span>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <div class="control-title">💰 Risk Management</div>
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Portfolio Value:</span>
+                        <span class="slider-value" id="portfolioValue">$10,000</span>
+                    </div>
+                    <input type="range" id="portfolio" min="1000" max="50000" step="1000" value="10000" oninput="updateSlider('portfolio', this.value)">
+                </div>
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Maximum Position Size (%):</span>
+                        <span class="slider-value" id="positionSizeValue">20%</span>
+                    </div>
+                    <input type="range" id="positionSize" min="5" max="50" step="1" value="20" oninput="updateSlider('positionSize', this.value)">
+                </div>
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Maximum Risk Per Trade (%):</span>
+                        <span class="slider-value" id="riskPerTradeValue">2%</span>
+                    </div>
+                    <input type="range" id="riskPerTrade" min="0.5" max="5" step="0.1" value="2" oninput="updateSlider('riskPerTrade', this.value)">
+                </div>
+            </div>
+
+            <div class="control-group">
+                <div class="control-title">⚡ Live Trading</div>
+                <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 15px;">
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="liveTrading" onchange="updateToggle('liveTrading', this.checked)">
+                        <span class="toggle-slider"></span>
+                    </label>
+                    <span>Enable Live Trading</span>
+                    <span class="live-trade-badge" id="liveTradeStatus">DISABLED</span>
+                </div>
+                <div style="color: #8899aa; font-size: 0.9em;">
+                    When enabled, approved trades will automatically execute through your connected broker
+                </div>
+            </div>
+
+            <button class="button" onclick="analyzeSignals()" style="width: 100%; padding: 15px; font-size: 1.1em;">
+                🚀 ANALYZE & TRADE
+            </button>
+        </div>
+
+        <!-- Broker Setup Tab -->
+        <div id="broker" class="tab-content">
+            <div class="control-group">
+                <div class="control-title">🔗 Connect Your Broker</div>
+                
+                <div style="margin-bottom: 20px;">
+                    <select id="brokerType" onchange="showBrokerForm()" style="padding: 10px; border-radius: 5px; background: rgba(255,255,255,0.05); color: white; border: 1px solid rgba(255,255,255,0.2); width: 100%;">
+                        <option value="webull">Webull</option>
+                        <option value="ibkr">Interactive Brokers</option>
+                    </select>
+                </div>
+
+                <!-- Webull Form -->
+                <div id="webullForm" class="broker-form">
+                    <div class="form-group">
+                        <label>Webull Username/Email</label>
+                        <input type="text" id="webullUsername" placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Webull Password</label>
+                        <input type="password" id="webullPassword" placeholder="••••••••">
+                    </div>
+                </div>
+
+                <!-- IBKR Form -->
+                <div id="ibkrForm" class="broker-form" style="display: none;">
+                    <div class="form-group">
+                        <label>Client ID</label>
+                        <input type="number" id="ibkrClientId" value="0" placeholder="0">
+                    </div>
+                    <div class="form-group">
+                        <label>Port Number</label>
+                        <input type="number" id="ibkrPort" value="7497" placeholder="7497">
+                    </div>
+                    <div class="form-group">
+                        <label>Host</label>
+                        <input type="text" id="ibkrHost" value="127.0.0.1" placeholder="127.0.0.1">
+                    </div>
+                </div>
+
+                <button class="button" onclick="connectBroker()" style="width: 100%;">
+                    🔗 CONNECT BROKER
+                </button>
+
+                <div id="brokerResult" style="margin-top: 15px; padding: 10px; border-radius: 5px; display: none;"></div>
+            </div>
+        </div>
+
+        <!-- Results Tab -->
+        <div id="results" class="tab-content">
+            <div id="resultsContent">
+                <div style="text-align: center; color: #8899aa; padding: 40px;">
+                    Run analysis to see trading results here...
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentConfig = {
+            min_rvol: 2.0,
+            min_percentage_gain: 5,
+            require_nhod: true,
+            max_float: 500,
+            portfolio_value: 10000,
+            max_position_size: 20,
+            max_risk_per_trade: 2,
+            live_trading: false
+        };
+
+        function switchTab(tabName) {
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            
+            event.target.classList.add('active');
+            document.getElementById(tabName).classList.add('active');
+        }
+
+        function updateSlider(type, value) {
+            const valueElements = {
+                rvol: { element: 'rvolValue', format: v => v + 'x' },
+                gain: { element: 'gainValue', format: v => v + '%' },
+                float: { element: 'floatValue', format: v => v + 'M' },
+                portfolio: { element: 'portfolioValue', format: v => '$' + parseInt(v).toLocaleString() },
+                positionSize: { element: 'positionSizeValue', format: v => v + '%' },
+                riskPerTrade: { element: 'riskPerTradeValue', format: v => v + '%' }
+            };
+
+            if (valueElements[type]) {
+                document.getElementById(valueElements[type].element).textContent = valueElements[type].format(value);
+            }
+
+            const configMap = {
+                rvol: 'min_rvol',
+                gain: 'min_percentage_gain', 
+                float: 'max_float',
+                portfolio: 'portfolio_value',
+                positionSize: 'max_position_size',
+                riskPerTrade: 'max_risk_per_trade'
+            };
+
+            if (configMap[type]) {
+                currentConfig[configMap[type]] = parseFloat(value);
+            }
+        }
+
+        function updateToggle(type, checked) {
+            const configMap = {
+                nhod: 'require_nhod',
+                liveTrading: 'live_trading'
+            };
+
+            if (configMap[type]) {
+                currentConfig[configMap[type]] = checked;
+                if (type === 'liveTrading') {
+                    document.getElementById('liveTradeStatus').textContent = checked ? 'LIVE' : 'DISABLED';
+                }
+            }
+        }
+
+        function showBrokerForm() {
+            const brokerType = document.getElementById('brokerType').value;
+            document.getElementById('webullForm').style.display = brokerType === 'webull' ? 'grid' : 'none';
+            document.getElementById('ibkrForm').style.display = brokerType === 'ibkr' ? 'grid' : 'none';
+        }
+
+        function connectBroker() {
+            const brokerType = document.getElementById('brokerType').value;
+            let brokerConfig = { broker_type: brokerType };
+
+            if (brokerType === 'webull') {
+                brokerConfig.username = document.getElementById('webullUsername').value;
+                brokerConfig.password = document.getElementById('webullPassword').value;
+            } else if (brokerType === 'ibkr') {
+                brokerConfig.client_id = document.getElementById('ibkrClientId').value;
+                brokerConfig.port = document.getElementById('ibkrPort').value;
+                brokerConfig.host = document.getElementById('ibkrHost').value;
+            }
+
+            fetch('/setup_broker', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(brokerConfig)
+            })
+            .then(response => response.json())
+            .then(data => {
+                const resultDiv = document.getElementById('brokerResult');
+                resultDiv.style.display = 'block';
+                resultDiv.style.background = data.success ? 'rgba(0, 255, 136, 0.1)' : 'rgba(255, 68, 68, 0.1)';
+                resultDiv.style.border = data.success ? '1px solid #00ff88' : '1px solid #ff4444';
+                resultDiv.style.color = data.success ? '#00ff88' : '#ff4444';
+                resultDiv.innerHTML = data.success ? 
+                    '✅ ' + data.message : 
+                    '❌ ' + data.message;
+
+                if (data.success) {
+                    updateBrokerStatus(true, brokerType);
+                }
+            })
+            .catch(error => {
+                const resultDiv = document.getElementById('brokerResult');
+                resultDiv.style.display = 'block';
+                resultDiv.style.background = 'rgba(255, 68, 68, 0.1)';
+                resultDiv.style.border = '1px solid #ff4444';
+                resultDiv.style.color = '#ff4444';
+                resultDiv.innerHTML = '❌ Connection failed: ' + error;
+            });
+        }
+
+        function updateBrokerStatus(connected, broker) {
+            const statusElement = document.getElementById('brokerStatus');
+            const indicator = statusElement.querySelector('.status-indicator');
+            
+            if (connected) {
+                indicator.className = 'status-indicator status-connected';
+                statusElement.innerHTML = '<span class="status-indicator status-connected"></span> Broker: Connected to ' + broker.toUpperCase();
+            } else {
+                indicator.className = 'status-indicator status-disconnected';
+                statusElement.innerHTML = '<span class="status-indicator status-disconnected"></span> Broker: Disconnected';
+            }
+        }
+
+        function analyzeSignals() {
+            const analyzeButton = event.target;
+            analyzeButton.innerHTML = '⏳ ANALYZING...';
+            analyzeButton.disabled = true;
+
+            fetch('/analyze', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(currentConfig)
+            })
+            .then(response => response.json())
+            .then(data => {
+                analyzeButton.innerHTML = '🚀 ANALYZE & TRADE';
+                analyzeButton.disabled = false;
+                displayResults(data);
+                
+                if (data.broker_connected !== undefined) {
+                    updateBrokerStatus(data.broker_connected, data.active_broker || 'unknown');
+                }
+            })
+            .catch(error => {
+                analyzeButton.innerHTML = '🚀 ANALYZE & TRADE';
+                analyzeButton.disabled = false;
+                alert('Analysis failed: ' + error);
+            });
+        }
+
+        function displayResults(data) {
+            const resultsDiv = document.getElementById('resultsContent');
+            
+            if (data.error) {
+                resultsDiv.innerHTML = `<div style="color: #ff4444; text-align: center; padding: 20px;">❌ ${data.error}</div>`;
+                return;
+            }
+
+            let html = `
+                <div style="margin-bottom: 20px;">
+                    <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center;">
+                        <div class="control-group">
+                            <div>Total Signals</div>
+                            <div style="font-size: 1.5em; color: #00ccff;">${data.total_signals}</div>
+                        </div>
+                        <div class="control-group">
+                            <div>Valid Signals</div>
+                            <div style="font-size: 1.5em; color: #00ff88;">${data.valid_signals}</div>
+                        </div>
+                        <div class="control-group">
+                            <div>Approved Trades</div>
+                            <div style="font-size: 1.5em; color: #00ff88;">${data.approved_trades}</div>
+                        </div>
+                        <div class="control-group">
+                            <div>Rejected Trades</div>
+                            <div style="font-size: 1.5em; color: #ff4444;">${data.rejected_trades}</div>
+                        </div>
+                    </div>
+                </div>
+            `;
+
+            if (data.approved_trades_list && data.approved_trades_list.length > 0) {
+                html += `<h3 style="margin: 20px 0 10px 0; color: #00ff88;">✅ APPROVED TRADES</h3>`;
+                data.approved_trades_list.forEach(trade => {
+                    const liveResult = trade.live_trade_result;
+                    html += `
+                        <div class="trade-card">
+                            <div class="trade-symbol">${trade.symbol}</div>
+                            <div>Entry: $${trade.entry_price.toFixed(2)} | Strength: ${trade.signal_strength}/100</div>
+                            <div>Shares: ${trade.position_data.shares_to_buy} | Value: $${trade.position_data.position_value.toFixed(2)}</div>
+                            <div>Stop Loss: $${trade.position_data.stop_price.toFixed(2)} | Max Loss: $${trade.position_data.max_loss_amount.toFixed(2)}</div>
+                            <div>Signal: ${trade.original_signal.reason}</div>
+                            ${liveResult ? `
+                                <div style="margin-top: 8px; padding: 8px; background: ${liveResult.success ? 'rgba(0, 255, 136, 0.1)' : 'rgba(255, 68, 68, 0.1)'}; border-radius: 5px;">
+                                    <strong>${liveResult.success ? '✅ LIVE TRADE EXECUTED' : '❌ LIVE TRADE FAILED'}:</strong> ${liveResult.message}
+                                </div>
+                            ` : ''}
+                        </div>
+                    `;
+                });
+            }
+
+            if (data.rejected_trades_list && data.rejected_trades_list.length > 0) {
+                html += `<h3 style="margin: 20px 0 10px 0; color: #ff4444;">❌ REJECTED TRADES</h3>`;
+                data.rejected_trades_list.forEach(trade => {
+                    html += `
+                        <div class="trade-card rejected">
+                            <div class="trade-symbol">${trade.symbol}</div>
+                            <div>Price: $${trade.entry_price.toFixed(2)} | Strength: ${trade.signal_strength}/100</div>
+                            <div>Risk Level: ${trade.risk_assessment.risk_level}</div>
+                            <div>Warnings: ${trade.risk_assessment.warnings.join(', ')}</div>
+                            <div>Signal: ${trade.original_signal.reason}</div>
+                        </div>
+                    `;
+                });
+            }
+
+            resultsDiv.innerHTML = html;
+            switchTab('results');
+        }
+
+        // Initialize sliders
+        document.querySelectorAll('input[type="range"]').forEach(slider => {
+            slider.dispatchEvent(new Event('input'));
+        });
+    </script>
+</body>
+</html>
+    

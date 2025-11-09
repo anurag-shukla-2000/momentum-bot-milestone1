@@ -1,0 +1,785 @@
+
+
+ — 8/18/25, 2:00 AM
+04:00  ↑  DHAI  < $.50c  ·  1  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 2,100x
+04:00  ↑  CUPR  < $2  ·  1  ~  :flag_sg:  |  Float: 7.4 M  |  RVol: 20,400x
+04:00  ↑  BTAI  < $7  ·  1  ~  :flag_us:  |  Float: 13.2 M  |  RVol: 40x  |  High CTB
+04:00  ↑  XNET  < $8  ·  1  ~  :flag_cn:  |  Float: 61.5 M  |  RVol: 750x
+04:01  ↗  RUN  < $15  ·  1  ~  :flag_us:  |  Float: 222 M  |  RVol: 10x  |  SI: 24.2%  |  Theme:  Solar
+04:01  ↑  ADAP  < $.10c  ·  1  NHOD  ~  :flag_gb:  |  Float: 238 M  |  RVol: 60x
+04:01  ↑  DHAI  < $.50c  74%  ·  2  NHOD  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 6,200x  |  Vol: 2.5 M
+04:01  ↑  IXHL  < $.50c  ·  1  NHOD  ~  :flag_au:  |  Float: 73.1 M  |  RVol: 0.7x
+04:01  ↑  PMNT  < $1  ·  1  NHOD  ~  :flag_us:  |  Float: 18.2 M  |  RVol: 250x
+04:02  ↑  PPCB  < $5  ·  1  ~  :flag_au:  |  Float: 11.6 M
+04:03  ↑  RVYL  < $.50c  ·  1  NHOD  ~  :flag_us:  |  Float: 15.3 M  |  RVol: 1,100x  |  High CTB
+04:03  ↑  PPCB  < $5  67%  ·  2  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  Vol: 20.5 k
+04:03  ↑  PPCB  < $6  106%  ·  3  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  Vol: 54.4 k
+04:04  ↑  PPCB  < $7  144%  ·  4  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  Vol: 86.2 k
+04:04  ↑  PPCB  < $9  194%  ·  5  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  Vol: 127 k
+04:05  ↑  PPCB  < $10  239%  ·  6  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 7,900x  |  Vol: 219 k
+
+
+ — 8/18/25, 2:08 AM
+04:08  ↑  PPCB  < $12  299%  ·  7  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 15,500x  |  Vol: 432 k
+04:08  ↗  PGEN  < $4  ·  1  NHOD  ~  :flag_us:  |  Float: 148 M  |  RVol: 550x  |  SI: 19.5%
+
+
+ — 8/18/25, 2:09 AM
+PPCB
+04:09  328.2%  504k vol
+
+
+ — 8/18/25, 2:14 AM
+04:14  ↑  ADAP  < $.10c  41%  ·  2  ~  :flag_gb:  |  Float: 238 M  |  RVol: 40x  |  Vol: 3.2 M
+04:15  ↑  ADAP  < $.10c  52%  ·  3  NHOD  ~  :flag_gb:  |  Float: 238 M  |  RVol: 45x  |  Vol: 3.8 M
+04:15  ↑  PPCB  < $14  353%  ·  8  NHOD  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 15,200x  |  Vol: 846 k
+04:16  ↑  CLRB  < $6  ·  1  NHOD  ~  :flag_us:  |  Float: 2.5 M  |  RVol: 1.2x
+04:18  ↗  TPIC  < $.10c  ·  1  3 green bars 1m  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 350x  |  SI: 17.6%
+04:19  ↑  BURU  < $.50c  ·  1  NHOD  ~  :flag_us:  |  RVol: 4.3x
+04:20  ↑  RVSN  < $.50c  ·  1  NHOD  ~  :flag_il:  |  Float: 51.1 M  |  RVol: 35x
+04:21  ↗  ETHZ  < $8  ·  1  NHOD  |  Reg SHO  |  High CTB
+
+
+ — 8/18/25, 2:22 AM
+ETHZ
+04:22  127k vol
+
+
+ — 8/18/25, 2:38 AM
+04:38  ↗  PPCB  < $10  229%  ·  9  3 green bars 1m  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 3,200x  |  Vol: 1.7 M
+04:39  ↑  IQ  < $3  ·  1  NHOD  ~  :flag_cn:  |  Float: 527 M  |  RVol: 40x
+
+
+ — 8/18/25, 2:53 AM
+04:53  ↑  ADAP  < $.10c  49%  ·  4  ~  :flag_gb:  |  Float: 238 M  |  RVol: 70x  |  Vol: 21.3 M
+04:57  ↑  ADAP  < $.10c  61%  ·  5  NHOD  ~  :flag_gb:  |  Float: 238 M  |  RVol: 90x  |  Vol: 26.8 M
+
+
+ — 8/18/25, 3:04 AM
+05:04  ↑  DHAI  < $.50c  49%  ·  3  test  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 1,100x  |  Vol: 24.4 M
+05:07  ↑  ADAP  < $.10c  59%  ·  6  ~  :flag_gb:  |  Float: 238 M  |  RVol: 100x  |  Vol: 39.3 M
+05:10  ↗  TPIC  < $.10c  -60%  ·  2  3 green bars 5m  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 150x  |  Vol: 3.1 M  |  SI: 17.6%
+05:11  ↑  TPIC  < $.15c  -55%  ·  3  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 150x  |  Vol: 3.3 M  |  SI: 17.6%
+
+
+ — 8/18/25, 3:13 AM
+05:13  ↑  TPIC  < $.15c  -50%  ·  4  NHOD  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 150x  |  Vol: 3.7 M  |  SI: 17.6%
+05:13  ↑  ADAP  < $.10c  58%  ·  7  ~  :flag_gb:  |  Float: 238 M  |  RVol: 125x  |  Vol: 48.1 M
+05:14  ↑  CLRB  < $6  37%  ·  2  NHOD  ~  :flag_us:  |  Float: 2.5 M  |  RVol: 3.7x  |  Vol: 73.2 k
+05:17  ↑  TPIC  < $.15c  -47%  ·  5  NHOD  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 175x  |  Vol: 4.4 M  |  SI: 17.6%
+
+
+ — 8/18/25, 3:45 AM
+Monday, 18 August
+Economic Events
+No High or Medium Impact events scheduled for today
+
+
+ — 8/18/25, 3:55 AM
+05:55  ↑  ADAP  < $.10c  56%  ·  8  test  ~  :flag_gb:  |  Float: 238 M  |  RVol: 100x  |  Vol: 70.4 M
+05:57  ↑  ADAP  < $.10c  67%  ·  9  NHOD  ~  :flag_gb:  |  Float: 238 M  |  RVol: 125x  |  Vol: 75.6 M
+
+
+ — 8/18/25, 4:00 AM
+BTG - 3 days ago
+Snowline Gold Announces Private Placement As B2gold Exercises Participation Right
+Link
+ - PR ↓ DROP
+
+ — 8/18/25, 4:01 AM
+EMPD  < $8  - Empery Digital Secures $25 Million Credit Facility to Fund Share Repurchases - Link  ~  :flag_us:  |  Float: 47.4 M  |  MC: 427 M  |  High CTB
+
+
+ — 8/18/25, 4:18 AM
+06:18  ↑  ADAP  < $.15c  76%  ·  10  NHOD  ~  :flag_gb:  |  Float: 238 M  |  RVol: 150x  |  Vol: 109 M
+
+
+ — 8/18/25, 4:27 AM
+06:27  ↗  NUWE  < $8  ·  1  NHOD  ~  :flag_us:  |  RVol: 0.5x  |  High CTB
+06:30  ↑  BURU  < $.50c  25%  ·  2  NHOD  ~  :flag_us:  |  RVol: 3.3x  |  Vol: 1.3 M
+
+
+ — 8/18/25, 4:34 AM
+06:34  ↑  BURU  < $.50c  31%  ·  3  NHOD  ~  :flag_us:  |  RVol: 10x  |  Vol: 4.2 M
+
+
+ — 8/18/25, 4:47 AM
+06:47  ↑  BURU  < $.50c  24%  ·  4  ~  :flag_us:  |  RVol: 50x  |  Vol: 20.8 M
+
+
+ — 8/18/25, 4:58 AM
+06:58  ↑  RVYL  < $.50c  33%  ·  2  test  ~  :flag_us:  |  Float: 15.3 M  |  RVol: 300x  |  Vol: 36.0 M  |  High CTB
+ - PR - Spike
+
+ — 8/18/25, 5:00 AM
+BTAI  < $7  - BioXcel Therapeutics Announces Positive FDA Pre-sNDA Meeting Comments for sNDA Submission for BXCL501 in Agitation Associated with Bipolar Disorders or Schizophrenia - Link  ~  :flag_us:  |  Float: 13.2 M  |  MC: 97.0 M  |  High CTB
+TRAW  < $2  - Traws Pharma Receives roval to Proceed with Phase 2 COVID Studies with Ratutrelvir, Expects Results by Year-End 2025 - Link  ~  :flag_us:  |  Float: 4.6 M  |  MC: 9.8 M
+SRXH  < $.50c  - SRx Health Solutions Signed a Letter of Intent to Acquire the Assets of Royal Uranium - Link  ~  :flag_us:  |  Float: 16.2 M  |  MC: 12.0 M  |  High CTB
+WULF  < $9  - TeraWulf Announces Fluidstack Expansion with 160 MW CB-5 Lease at Lake Mariner - Link  ~  :flag_us:  |  Float: 290 M  |  MC: 3.4 B  |  SI: 30.4%
+ - PR ↓ DROP
+
+ — 8/18/25, 5:05 AM
+WULF  < $9  - TeraWulf Inc. Announces Proposed Private Offering of $400 Million of Convertible Notes - Link  ~  :flag_us:  |  Float: 290 M  |  MC: 3.4 B  |  SI: 30.4%
+
+
+ — 8/18/25, 5:05 AM
+07:05  ↑  CUPR  < $2  19%  ·  2  ~  :flag_sg:  |  Float: 7.4 M  |  RVol: 700x  |  Vol: 510 k  |  High CTB
+07:05  SEC  BTAI - Form 8-K - Link
+Alpha Zenith
+
+ — 8/18/25, 5:08 AM
+🔔 Updated Alerts
+Watching BTAI
+
+
+ — 8/18/25, 5:08 AM
+07:08  ↗  SRXH  < $.50c  -16%  ·  2  NHOD  ~  :flag_us:  |  Float: 16.2 M  |  RVol: 35x  |  Vol: 1.9 M  |  High CTB  |  PR⬏
+
+ — 8/18/25, 5:15 AM
+SERV  < $11  - Serve Robotics Acquires Vayu Robotics to Pioneer AI Foundation Model-Based Autonomy for Last-Mile Delivery - Link  ~  :flag_us:  |  Float: 43.1 M  |  MC: 585 M  |  SI: 25.0%
+
+ — 8/18/25, 5:23 AM
+07:23  ↑  BSLK  < $11  ·  1  NHOD  ~  :flag_us:  |  Float: 1.4 M  |  RVol: 0.2x  |  Theme:  De-SPAC
+
+ — 8/18/25, 5:24 AM
+07:24  ↗  SRXH  < $.50c  -9%  ·  3  3 green bars 3m  ~  :flag_us:  |  Float: 16.2 M  |  RVol: 40x  |  Vol: 2.5 M  |  High CTB  |  PR⬏
+
+ — 8/18/25, 5:27 AM
+07:27  ↑  DHAI  < $.50c  47%  ·  4  after-lull  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 700x  |  Vol: 49.9 M
+
+ — 8/18/25, 5:30 AM
+ONMD  < $1  - OneMedNet initiates new Subscription Revenue model in partnership with Circle CVI - Link  ~  :flag_us:  |  Float: 20.8 M  |  MC: 29.0 M
+PSTV  < $1  - Plus Therapeutics Presents Positive ReSPECT-LM Clinical Trial Results of REYOBIQ™ in Leptomeningeal Metastases - Link  ~  :flag_us:  |  Float: 60.3 M  |  MC: 51.2 M
+SNGX  < $3  - FDA Grants Soligenix Orphan Drug Designation for the Treatment of Behçet's Disease after Reviewing Recent Phase 2 Clinical Study Results - Link  ~  :flag_us:  |  Float: 3.3 M  |  MC: 11.6 M  |  Reg SHO
+
+ — 8/18/25, 5:33 AM
+07:33  ↑  SNGX  < $5  46%  ·  2  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 3.8x  |  Vol: 1.4 M  |  Reg SHO  |  PR⬏
+ - PR - Spike
+
+ — 8/18/25, 5:34 AM
+PRZO  < $2  - ParaZero Receives Order from a Defense Entity for its Counter Drone Technology - Link  ~  :flag_il:  |  Float: 17.9 M  |  MC: 28.7 M
+
+ — 8/18/25, 5:37 AM
+07:37  ↑  SNGX  < $5  54%  ·  3  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 10x  |  Vol: 4.0 M  |  Reg SHO  |  PR⬏
+
+
+ — 8/18/25, 5:40 AM
+07:40:00  ENLV  Halted  |  News Pending  →  $1.9 ~ 256 k vol 
+Halted 🤚 for News Pending
+ENLV - Enlivex Announces Positive Topline Data From Multi-Country, Randomized, Controlled, Phase I/II Trial Evaluating Allocetra in Patients With Moderate-To-Severe Knee Osteoarthritis
+Link
+
+
+ — 8/18/25, 5:48 AM
+07:48  ↑  SNGX  < $5  57%  ·  4  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 20x  |  Vol: 8.8 M  |  Reg SHO  |  PR⬏
+
+
+ — 8/18/25, 6:00 AM
+NVNI  < $1  - Nuvini Group Unveils New Leadership Incentive Plan, Underscoring Commitment to Shareholders - Link  ~  :flag_br:  |  Float: 14.2 M  |  MC: 20.8 M  |  SI: 40.7%
+ - PR - Spike
+
+ — 8/18/25, 6:00 AM
+CUPR  < $2  - Cuprina Reaffirms Commitment to Shareholders and Patients  Following Recent Stock Market Activity - Link  ~  :flag_sg:  |  Float: 7.4 M  |  MC: 28.5 M  |  High CTB
+UCAR  < $3  - U Power Announces Strategic Partnership with SAIC-Hongyan and UNEX EV to Deploy Battery-Swing Compatible Heavy Trucks in Thailand and Beyond - Link  ~  :flag_cn:  |  Float: 3.7 M  |  MC: 10.5 M
+YEXT  < $10  - Yext CEO Submits Non-Binding Acquisition Proposal; Expresses Openness to Alternative Bidders in Pursuit of Maximizing Stockholder Value - Link  ~  :flag_us:  |  Float: 98.9 M  |  MC: 990 M
+
+
+ — 8/18/25, 6:01 AM
+08:01  ↑  FAAS  < $.50c  ·  1  NHOD  ~  :flag_sg:  |  Float: 18.3 M  |  RVol: 5.6x  |  High CTB  |  Theme:  De-SPAC
+08:01  ↑  NVFY  < $3  ·  1  NHOD  ~  :flag_us:  |  Float: 9.6 M  |  RVol: 12x
+ - PR - Spike
+
+ — 8/18/25, 6:01 AM
+AMOD  < $2  - Alpha Modus Agrees to Preferred Stock Exchange to Eliminate ~$41 Million in Mezzanine Equity, Strengthening Balance Sheet, and Fully Aligning Insider Interests - Link  ~  :flag_us:  |  Float: 15.3 M  |  MC: 45.7 M
+
+
+ — 8/18/25, 6:01 AM
+NVFY
+08:01  50.8%  56.5k vol
+
+
+ — 8/18/25, 6:01 AM
+08:01  ↑  NVFY  < $3  62%  ·  2  NHOD  ~  :flag_us:  |  Float: 9.6 M  |  RVol: 125x  |  Vol: 69.6 k
+
+
+ — 8/18/25, 6:02 AM
+NVFY
+08:02  83.1%  115k vol
+ - PR - Spike
+
+ — 8/18/25, 6:02 AM
+VTAK  < $3  - Catheter Precision Receives roval for LockeT in the United Kingdom - Link  ~  :flag_us:  |  Float: 1.2 M  |  MC: 3.2 M  ~  1 for 19  R/S  Aug. 15
+
+
+ — 8/18/25, 6:03 AM
+VTAK
+08:03  34.1%  129k vol
+
+ — 8/18/25, 6:05 AM
+08:05  ↑  ENLV  < $3  ~  :flag_il:  |  Float: 22.7 M  |  IO: 11.52%  |  MC: 45.8 M
+2 days ago  SEC  Form 6-K - Link
+2 days ago  SEC  Form 6-K - Link
+2 days ago  PR  Enlivex Announces Positive Topline Data From Multi-Country, Randomized, Controlled, Phase I/II Trial Evaluating Allocetra in Patients With Moderate-To-Severe Knee Osteoarthritis - Link
+08:07  ↑  VTAK  < $5  65%  ·  2  NHOD  ~  :flag_us:  |  Float: 1.2 M  |  RVol: 9.2x  |  Vol: 1.7 M  |  PR⬏  ~  1 for 19  R/S  Aug. 15
+
+ — 8/18/25, 6:12 AM
+08:12  ↑  VTAK  < $5  81%  ·  3  NHOD  ~  :flag_us:  |  Float: 1.2 M  |  RVol: 30x  |  Vol: 5.2 M  |  PR⬏  ~  1 for 19  R/S  Aug. 15
+
+
+ — 8/18/25, 6:29 AM
+08:29  ↑  SRXH  < $.50c  -4%  ·  4  NHOD  ~  :flag_us:  |  Float: 16.2 M  |  RVol: 50x  |  Vol: 6.9 M  |  High CTB  |  PR⬏
+
+
+ — 8/18/25, 6:30 AM
+08:30  ↑  ASBP  < $.50c  ~  :flag_us:  |  Float: 39.4 M  |  IO: 4.13%  |  MC: 17.6 M
+2 days ago  PR  Aspire Biopharma Announces Positive Top-Line Results from Clinical Trial of Investigational New Sublingual Aspirin Product for Treatment of Suspected Acute Myocardial Infarction (Heart Attack) - Link
+ - PR - Spike
+
+ — 8/18/25, 6:30 AM
+SGD  < $2  - Safe and Green Development Corporation Reports Over 3,200% Year-Over-Year Revenue Growth in Q2 2025; Resource Group Integration Positions Company for Accelerated Second-Half Performance - Link  ~  :flag_us:  |  Float: 1.0 M  |  MC: 2.5 M  |  SI: 103.1%  |  High CTB
+
+
+ — 8/18/25, 6:30 AM
+08:30  ↑  NMTC  < $1  ~  :flag_us:  |  Float: 44.0 M  |  IO: 42.18%  |  MC: 43.0 M
+2 days ago  PR  NeuroOne® Receives FDA 510(k) Clearance for OneRF® Trigeminal Nerve Ablation System to Treat Facial Pain - Link
+08:30  ↑  BDRX  < $8  ~  :flag_gb:  |  IO: 24.78%  |  MC: 490 k  ~  1 for 10  R/S  Jul. 31
+2 days ago  PR  Biodexa Announces Enrolment of First Patients into Pivotal Phase 3 Serenta Trial  in Familial Adenomatous Polyposis (FAP) - Link
+ - PR - Spike
+
+ — 8/18/25, 6:31 AM
+REBN  < $4  - Reborn Coffee Launches Strategic Review of Regulated Digital Asset Integration in Treasury and Retail Operations - Link  ~  :flag_us:  |  Float: 2.5 M  |  MC: 16.1 M
+IBO  < $1  - Impact Biomedical Inc (IBO) Announces 3F™ US Patent Issue - Link  ~  :flag_us:  |  Float: 12.1 M  |  MC: 7.6 M
+ADN  < $4  - Advent Technologies and Stralis announce Pioneering Relationship to Advance Hydrogen Electric Flight - Link  ~  :flag_us:  |  Float: 2.6 M  |  MC: 9.3 M  |  High CTB
+
+ — 8/18/25, 6:33 AM
+08:33  ↗  XPON  < $2  ·  1  NHOD  ~  :flag_us:  |  Float: 3.4 M  |  RVol: 3.4x  |  High CTB  |  Theme:  Lithium
+
+ — 8/18/25, 6:37 AM
+08:37  ↑  VTAK  < $6  97%  ·  5  NHOD  ~  :flag_us:  |  Float: 1.2 M  |  RVol: 80x  |  Vol: 15.9 M  |  PR⬏  ~  1 for 19  R/S  Aug. 15
+08:41  ↑  ASBP  < $1  94%  ·  3  NHOD  ~  :flag_us:  |  Float: 39.4 M  |  RVol: 250x  |  Vol: 17.7 M  |  PR⬏
+08:43  ↑  SGD  < $2  28%  ·  4  ~  :flag_us:  |  Float: 1.0 M  |  RVol: 100x  |  Vol: 2.7 M  |  SI: 103.1%  |  High CTB  |  PR⬏
+
+
+ — 8/18/25, 6:48 AM
+08:48  ↗  IOBT  < $3  ·  1  NHOD  ~  :flag_dk:  |  Float: 48.4 M  |  RVol: 25x
+08:49  ↑  SGD  < $2  40%  ·  5  NHOD  ~  :flag_us:  |  Float: 1.0 M  |  RVol: 175x  |  Vol: 4.7 M  |  SI: 103.1%  |  High CTB  |  PR⬏
+
+ — 8/18/25, 6:50 AM
+SGD
+08:50  52.9%  5.9M vol
+
+ — 8/18/25, 6:55 AM
+08:55  ↑  ADAP  < $.10c  56%  ·  11  after-lull  ~  :flag_gb:  |  Float: 238 M  |  RVol: 175x  |  Vol: 296 M
+09:00  ↑  GDRX  < $5  ·  1  ~  :flag_us:  |  Float: 81.2 M  |  RVol: 2.5x
+
+ — 8/18/25, 7:00 AM
+GDRX
+09:00  29.5%  34.3k vol
+
+ — 8/18/25, 7:00 AM
+09:00  SEC  SNGX - Form 8-K - Link
+ - PR - Spike
+
+ — 8/18/25, 7:02 AM
+RDHL  < $2  - RedHill Received Talicia® Licensing Payments Totaling $1.1 Million - Link  ~  :flag_il:  |  Float: 2.3 M  |  MC: 3.2 M  |  High CTB
+
+
+ — 8/18/25, 7:05 AM
+09:05  ↑  ASBP  < $1  108%  ·  4  NHOD  ~  :flag_us:  |  Float: 39.4 M  |  RVol: 700x  |  Vol: 57.5 M  |  PR⬏
+ - PR - Spike
+
+ — 8/18/25, 7:05 AM
+GDRX  < $5  - GoodRx Announces Collaboration with Novo Nordisk to Expand Access to Ozempic® and Wegovy® for $499-Per-Month - Link  ~  :flag_us:  |  Float: 81.2 M  |  MC: 1.3 B
+
+ — 8/18/25, 7:09 AM
+09:09  ↗  RDHL  < $2  19%  ·  2  NHOD  ~  :flag_il:  |  Float: 2.3 M  |  RVol: 45x  |  Vol: 79.6 k  |  High CTB
+2 days ago  SEC  Form 6-K - Link
+2 days ago  PR  RedHill Received Talicia® Licensing Payments Totaling $1.1 Million - Link
+09:11  ↑  RAY  < $4  ·  1  NHOD  ~  :flag_hk:  |  Float: 30.0 M  |  RVol: 3.2x  |  High CTB
+09:14  ↗  PPCB  < $6  87%  ·  11  3 green bars 2m  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 2,100x  |  Vol: 9.5 M
+
+
+ — 8/18/25, 7:17 AM
+09:17  ↑  NVAX  < $11  ·  1  NHOD  ~  :flag_us:  |  Float: 148 M  |  RVol: 2.3x  |  SI: 28.6%  |  Theme:  Covid
+09:17  ↑  IOBT  < $3  21%  ·  2  NHOD  ~  :flag_dk:  |  Float: 48.4 M  |  RVol: 80x  |  Vol: 2.3 M
+09:19  ↑  XPON  < $3  16%  ·  2  NHOD  ~  :flag_us:  |  Float: 3.4 M  |  RVol: 16x  |  Vol: 959 k  |  High CTB  |  Theme:  Lithium
+ - PR - Spike
+
+ — 8/18/25, 7:20 AM
+AEHL  < $5  - AEHL Signs Strategic Agreement with BitGo to Advance Bitcoin Acquisition and Security - Link  ~  :flag_cn:  |  Float: 820 k  |  MC: 12.0 M  |  SI: 26.3%  |  High CTB
+
+
+ — 8/18/25, 7:23 AM
+09:23  ↑  GDRX  < $5  33%  ·  3  NHOD  ~  :flag_us:  |  Float: 81.2 M  |  RVol: 1,000x  |  Vol: 3.0 M  |  PR⬏
+ - PR - Spike
+
+ — 8/18/25, 7:25 AM
+ZDAI  < $1  - Primega Group Acquires China Wangmao Liquor Industry Group to Enter the Premium Baijiu Market and Drive Diversified Growth - Link  ~  :flag_hk:  |  Float: 6.8 M  |  MC: 13.7 M
+
+09:29  ↑  GNPX  < $.50c  ~  :flag_us:  |  Float: 32.6 M  |  IO: 2.23%  |  MC: 7.2 M
+2 days ago  PR  Genprex Receives Notice of Allowance for Multiple Patents for Reqorsa® Gene Therapy with PD-L1 and PD-1 Antibodies to Treat Cancers - Link
+
+
+ — 8/18/25, 7:30 AM
+Market Open :bell:
+GNPX
+09:30  17.8%  417k vol
+
+
+ — 8/18/25, 7:30 AM
+09:30  ↑  RUN  < $16  12%  ·  2  NHOD  ~  :flag_us:  |  Float: 222 M  |  RVol: 200x  |  Vol: 2.4 M  |  SI: 24.2%  |  Theme:  Solar
+09:30  ↑  SHLS  < $6  ·  1  NHOD  ~  :flag_us:  |  Float: 164 M  |  RVol: 175x  |  Theme:  Solar
+09:30  ↑  IPA  < $3  ·  1  NHOD  ~  :flag_us:  |  Float: 40.0 M  |  RVol: 250x
+09:30  ↑  IQ  < $3  22%  ·  2  NHOD  ~  :flag_cn:  |  Float: 527 M  |  RVol: 175x  |  Vol: 9.7 M
+09:30  ↑  OPEN  < $4  ·  1  NHOD  ~  :flag_us:  |  Float: 642 M  |  RVol: 16x  |  SI: 23.4%
+09:30  ↑  APLD  < $16  ~  :flag_us:  |  Float: 207 M  |  IO: 57.16%  |  MC: 3.7 B  |  SI: 31.0%
+2 days ago  PR  lied Digital to Break Ground on $3 Billion Polaris Forge 2 Campus in September 2025, Expanding North Dakota's Role as a National AI Infrastructure Leader - Link
+
+
+ — 8/18/25, 7:30 AM
+IPA
+09:30  18.0%  525k vol
+
+
+ — 8/18/25, 7:31 AM
+09:31  ↑  KYIV  < $14  ·  1  NHOD  ~  :flag_ae:  |  Float: 23.3 M  |  RVol: 1.1x
+09:31  ↑  BITF  < $2  ~  :flag_ca:  |  Float: 516 M  |  IO: 19.28%  |  MC: 697 M
+2 days ago  PR  Bitfarms oints Former AWS Executive Wayne Duso to Board of Directors - Link
+09:31  ↑  NVAX  < $11  10%  ·  2  NHOD  ~  :flag_us:  |  Float: 148 M  |  RVol: 25x  |  Vol: 776 k  |  SI: 28.6%  |  Theme:  Covid
+09:31  ↑  IOBT  < $3  21%  ·  3  NHOD  ~  :flag_dk:  |  Float: 48.4 M  |  RVol: 175x  |  Vol: 3.4 M
+
+
+ — 8/18/25, 7:31 AM
+09:31  ↑  IPA  < $3  20%  ·  2  NHOD  ~  :flag_us:  |  Float: 40.0 M  |  RVol: 100x  |  Vol: 748 k
+09:31  ↑  BMR  < $4  ·  1  NHOD  ~  :flag_il:  |  Float: 10.9 M  |  RVol: 150x
+
+ — 8/18/25, 7:32 AM
+DTSS  < $2  - Datasea Achieves Breakthrough in Acoustic Technology, Accelerating Billion-Dollar Commercialization in Healthcare - Link  ~  :flag_cn:  |  Float: 3.6 M  |  MC: 13.8 M
+
+ — 8/18/25, 7:33 AM
+09:33  ↑  AERT  < $2  ·  1  NHOD  ~  :flag_sg:  |  Float: 11.3 M  |  RVol: 150x  |  High CTB
+
+
+ — 8/18/25, 7:33 AM
+09:33:07  TNXP  Halted DOWN  |  Volatility  →  $45.31 ~ 911 k vol 
+
+ — 8/18/25, 7:35 AM
+09:35  ↗  PPCB  < $8  163%  ·  12  3 green bars 1m  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 3,000x  |  Vol: 14.1 M
+
+
+ — 8/18/25, 7:37 AM
+09:37  ↗  OTLK  < $4  ·  1  NHOD  ~  :flag_us:  |  Float: 27.4 M  |  RVol: 50x
+09:39  ↗  MDCX  < $3  ·  1  3 green bars 3m  ~  :flag_ca:  |  Float: 2.6 M  |  RVol: 20x  |  SI: 18.2%
+
+ — 8/18/25, 7:40 AM
+09:40  ↑  TPIC  < $.15c  -44%  ·  6  NHOD  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 125x  |  Vol: 21.1 M  |  SI: 17.6%
+
+ — 8/18/25, 7:45 AM
+09:45  ↑  PPCB  < $10  223%  ·  13  NSH  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 5,200x  |  Vol: 25.6 M
+MB #4 top-gainer +40.6% - 102,089 vol
+
+
+ — 8/18/25, 7:46 AM
+09:46:34  MB  Halted UP  |  Volatility  →  $5.07 ~ 99.6 k vol 
+
+
+ — 8/18/25, 7:47 AM
+09:47  ↑  GDRX  < $6  36%  ·  4  NHOD  ~  :flag_us:  |  Float: 81.2 M  |  RVol: 125x  |  Vol: 12.3 M  |  PR⬏
+
+ — 8/18/25, 7:55 AM
+09:55  ↗  PMNT  < $1  -8%  ·  2  3 green bars 5m  ~  :flag_us:  |  Float: 18.2 M  |  RVol: 30x  |  Vol: 3.0 M  |  High CTB
+
+ — 8/18/25, 7:56 AM
+09:56  ↑  ASBP  < $1  131%  ·  5  NHOD  ~  :flag_us:  |  Float: 39.4 M  |  RVol: 1,400x  |  Vol: 175 M  |  PR⬏
+
+ — 8/18/25, 7:57 AM
+09:57  ↗  SRXH  < $.50c  -6%  ·  5  3 green bars 3m  ~  :flag_us:  |  Float: 16.2 M  |  RVol: 80x  |  Vol: 10.3 M  |  High CTB  |  PR⬏
+
+ — 8/18/25, 7:59 AM
+09:59  ↑  MB  < $7  ·  1  NHOD  ~  :flag_hk:  |  Float: 4.7 M  |  RVol: 40x  |  High CTB
+
+
+ — 8/18/25, 8:00 AM
+09:59:54  MB  Halted UP  |  Volatility  →  $6.38 ~ 155 k vol 
+
+ — 8/18/25, 8:01 AM
+10:01  ↑  DHAI  < $.50c  32%  ·  5  NSH  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 125x  |  Vol: 84.6 M
+10:03  ↑  SNGX  < $5  55%  ·  5  NSH  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 275x  |  Vol: 47.7 M  |  Reg SHO
+2 days ago  SEC  Form 8-K - Link
+2 days ago  PR  FDA Grants Soligenix Orphan Drug Designation for the Treatment of Behçet's Disease after Reviewing Recent Phase 2 Clinical Study Results - Link
+10:04  ↑  SNGX  < $5  68%  ·  6  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 300x  |  Vol: 49.8 M  |  Reg SHO  |  PR+⬏
+
+10:10:24  MB  Halted DOWN  |  Volatility  →  $6.15 ~ 298 k vol 
+
+ — 8/18/25, 8:16 AM
+10:15:50  MB  Halted DOWN  |  Volatility  →  $5.36 ~ 353 k vol 
+
+ — 8/18/25, 8:21 AM
+10:21  ↗  CODX  < $.50c  ~  :flag_us:  |  Float: 30.7 M  |  IO: 15.41%  |  MC: 10.1 M
+2 days ago  PR  Co-Diagnostics, Inc. to Host Booth at 17th Next Generation Dx Summit in Washington, D.C. - Link
+
+
+ — 8/18/25, 8:25 AM
+10:25  ↑  DHAI  < $.50c  46%  ·  6  NSH  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 175x  |  Vol: 105 M
+
+
+ — 8/18/25, 8:30 AM
+10:30:09  MB  Halted UP  |  Volatility  →  $6.13 ~ 786 k vol 
+10:31:25  ATLN  Halted DOWN  |  Volatility  →  $3.85 ~ 134 k vol 
+10:31:44  IROH  Halted DOWN  |  Volatility  →  $8.26 ~ 51.2 k vol 
+
+
+ — 8/18/25, 8:33 AM
+10:33  ↗  FLYE  < $1  ·  1  3 green bars 3m  ~  :flag_us:  |  Float: 18.1 M  |  RVol: 16x  |  Reg SHO  |  High CTB
+10:37  ↑  WGRX  < $1  ·  1  NHOD  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 13x
+WGRX #4 top-gainer +48.6% - 818,767 vol
+10:38  ↑  WGRX  < $1  59%  ·  2  NHOD  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 25x  |  Vol: 1.2 M
+
+ — 8/18/25, 8:40 AM
+10:40  ↗  APLD  < $17  16%  ·  2  3 green bars 10m  ~  :flag_us:  |  Float: 207 M  |  RVol: 4.4x  |  Vol: 28.9 M  |  SI: 31.0%  |  PR⬏
+10:40  ↗  FAAS  < $.50c  ~  :flag_sg:  |  Float: 18.3 M  |  IO: 9.72%  |  MC: 19.6 M  |  High CTB
+2 days ago  PR  DigiAsia Indonesia Revamps Strategy, Shifts from Super  to Simple  to Strengthen Embedded Finance Growth - Link
+10:40  ↗  EQ  < $2  ·  1  3 green bars 10m  ~  :flag_us:  |  Float: 17.6 M  |  RVol: 6.1x
+
+ — 8/18/25, 8:42 AM
+10:42:08  ATLN  Halted UP  |  Volatility  →  $3.92 ~ 155 k vol 
+
+
+ — 8/18/25, 8:44 AM
+10:44  ↗  EQ  < $2  19%  ·  2  NHOD  ~  :flag_us:  |  Float: 17.6 M  |  RVol: 8.0x  |  Vol: 1.9 M
+10:48  ↑  SNGX  < $6  90%  ·  7  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 300x  |  Vol: 76.0 M  |  Reg SHO  |  PR+⬏
+
+ — 8/18/25, 8:54 AM
+$NUWE Nuwellis receives FDA 510(k) roval for its Dual Lumen extended length hemodialysis, non-implanted, ultrafiltration catheter (just posted today). https://t.co/Qp7wDGVCwI
+
+ — 8/18/25, 9:00 AM
+11:00  ↗  AAOI  < $26  ·  1  4 green bars 15m  ~  :flag_us:  |  Float: 57.4 M  |  RVol: 3.0x  |  SI: 20.6%
+11:00  ↑  SNGX  < $6  104%  ·  8  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 325x  |  Vol: 87.4 M  |  Reg SHO  |  PR+⬏
+
+ — 8/18/25, 9:06 AM
+11:06  ↑  SNGX  < $7  124%  ·  9  NHOD  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 375x  |  Vol: 96.6 M  |  Reg SHO  |  PR+⬏
+
+ — 8/18/25, 9:33 AM
+11:33  ↗  PPCB  < $7  140%  ·  14  3 green bars 1m  ~  :flag_au:  |  Float: 11.6 M  |  RVol: 8,800x  |  Vol: 56.3 M
+11:38  ↑  WGRX  < $1  60%  ·  3  test  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 550x  |  Vol: 49.7 M
+
+
+ — 8/18/25, 9:45 AM
+11:45  ↗  LTRX  < $4  ~  :flag_us:  |  Float: 29.0 M  |  IO: 29.48%  |  MC: 134 M
+2 days ago  PR  Lantronix Solution Powers U.S. Army-roved Teal Drones, a Red Cat Holdings Co., Unlocking Secure Edge AI Growth Opportunity - Link
+11:45  ↑  WGRX  < $2  72%  ·  4  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 600x  |  Vol: 56.0 M
+11:45  ↑  WGRX  < $2  74%  ·  5  NHOD  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 600x  |  Vol: 56.7 M
+
+
+ — 8/18/25, 9:51 AM
+11:51  ↑  WGRX  < $2  77%  ·  6  NHOD  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 650x  |  Vol: 62.3 M
+11:51  ↑  TNYA  < $2  ·  1  NHOD  ~  :flag_us:  |  Float: 134 M  |  RVol: 11x
+11:54  ↑  EQ  < $2  25%  ·  3  NHOD  ~  :flag_us:  |  Float: 17.6 M  |  RVol: 6.7x  |  Vol: 3.0 M
+
+
+ — 8/18/25, 10:01 AM
+12:01  ↑  MB  < $7  72%  ·  2  test  ~  :flag_hk:  |  Float: 4.7 M  |  RVol: 80x  |  Vol: 1.6 M  |  High CTB
+
+
+ — 8/18/25, 10:02 AM
+12:02:02  MB  Halted UP  |  Volatility  →  $6.09 ~ 1.5 M vol 
+
+
+ — 8/18/25, 10:09 AM
+12:09  ↗  MB  < $7  86%  ·  3  3 green bars 3m  ~  :flag_hk:  |  Float: 4.7 M  |  RVol: 90x  |  Vol: 1.9 M  |  High CTB
+12:11  ↑  VTAK  < $4  43%  ·  6  after-lull  ~  :flag_us:  |  Float: 1.2 M  |  RVol: 30x  |  Vol: 44.0 M  |  PR⬏  ~  1 for 19  R/S  Aug. 15
+12:14  ↑  MB  < $8  104%  ·  4  NHOD  ~  :flag_hk:  |  Float: 4.7 M  |  RVol: 125x  |  Vol: 2.5 M  |  High CTB
+
+
+ — 8/18/25, 10:16 AM
+12:16:00  MB  Halted UP  |  Volatility  →  $7.56 ~ 2.8 M vol 
+
+
+ — 8/18/25, 10:21 AM
+12:21  ↑  MB  < $8  122%  ·  5  NHOD  ~  :flag_hk:  |  Float: 4.7 M  |  RVol: 125x  |  Vol: 3.1 M  |  High CTB
+
+
+ — 8/18/25, 10:56 AM
+12:56:07  MB  Halted UP  |  Volatility  →  $7.99 ~ 7.2 M vol 
+
+
+ — 8/18/25, 11:01 AM
+13:01  SEC  ADN - Form S-1 - Link
+
+
+ — 8/18/25, 11:02 AM
+13:02:06  MB  Halted DOWN  |  Volatility  →  $7.46 ~ 7.7 M vol 
+
+
+ — 8/18/25, 11:03 AM
+13:03  ↑  ADN  < $5  30%  ·  2  ~  :flag_us:  |  Float: 2.6 M  |  RVol: 16x  |  Vol: 1.1 M  |  High CTB
+2 days ago  SEC  Form S-1 - Link
+2 days ago  SEC  Form 8-K - Link
+2 days ago  PR  Advent Technologies and Stralis announce Pioneering Relationship to Advance Hydrogen Electric Flight - Link
+13:09  ↑  QH  < $.15c  ·  1  NHOD  ~  :flag_cn:  |  RVol: 3.0x  |  Reg SHO
+
+
+ — 8/18/25, 11:13 AM
+13:13  ↑  TPIC  < $.15c  -40%  ·  7  NHOD  ~  :flag_us:  |  Float: 33.9 M  |  RVol: 35x  |  Vol: 53.5 M  |  SI: 17.6%
+13:18  ↑  ILLR  < $1  ·  1  NHOD  ~  :flag_us:  |  Float: 165 M  |  RVol: 2.3x
+
+
+ — 8/18/25, 11:18 AM
+ILLR
+13:18  49.7%  624k vol
+
+
+ — 8/18/25, 11:22 AM
+13:22  ↑  SNGX  < $6  86%  ·  10  after-lull  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 275x  |  Vol: 146 M  |  Reg SHO  |  PR+⬏
+
+
+ — 8/18/25, 11:27 AM
+13:27  ↑  SNGX  < $7  118%  ·  11  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 275x  |  Vol: 149 M  |  Reg SHO  |  PR+⬏
+
+ — 8/18/25, 11:35 AM
+13:35  ↑  ILLR  < $1  41%  ·  2  ~  :flag_us:  |  Float: 165 M  |  RVol: 35x  |  Vol: 8.0 M
+13:38  ↑  ONMD  < $1  16%  ·  2  NHOD  ~  :flag_us:  |  Float: 20.8 M  |  RVol: 8.8x  |  Vol: 2.7 M  |  High CTB  |  PR⬏
+
+
+ — 8/18/25, 11:43 AM
+13:43  ↑  ONMD  < $1  19%  ·  3  NHOD  ~  :flag_us:  |  Float: 20.8 M  |  RVol: 9.6x  |  Vol: 2.9 M  |  High CTB  |  PR⬏
+13:45  ↑  ONMD  < $1  31%  ·  4  NHOD  ~  :flag_us:  |  Float: 20.8 M  |  RVol: 12x  |  Vol: 3.5 M  |  High CTB  |  PR⬏
+13:47  ↑  DHAI  < $.50c  36%  ·  7  after-lull  ~  :flag_us:  |  Float: 21.4 M  |  RVol: 90x  |  Vol: 145 M
+13:49  ↑  ONMD  < $1  38%  ·  5  NHOD  ~  :flag_us:  |  Float: 20.8 M  |  RVol: 19x  |  Vol: 5.5 M  |  High CTB  |  PR⬏
+
+
+ — 8/18/25, 11:51 AM
+13:51  ↑  EVOK  < $6  ·  1  NHOD  ~  :flag_us:  |  Float: 1.5 M  |  RVol: 0.6x  |  High CTB
+
+ — 8/18/25, 1:02 PM
+15:02  ↑  APUS  < $2  ·  1  NHOD  ~  :flag_us:  |  Float: 2.1 M  |  RVol: 2.8x
+15:03  ↗  ALXO  < $1  ·  1  NHOD  ~  :flag_us:  |  Float: 37.5 M  |  RVol: 8.1x
+15:08  ↑  ALXO  < $1  52%  ·  2  NHOD  ~  :flag_us:  |  Float: 37.5 M  |  RVol: 11x  |  Vol: 3.7 M
+
+
+ — 8/18/25, 1:26 PM
+ALXO #4 top-gainer +54.0% - 7,400,016 vol
+15:31  ↑  ALXO  < $2  59%  ·  3  NHOD  ~  :flag_us:  |  Float: 37.5 M  |  RVol: 25x  |  Vol: 8.8 M
+
+
+ — 8/18/25, 1:33 PM
+15:33  ↑  SNGX  < $6  98%  ·  12  after-lull  ~  :flag_us:  |  Float: 3.3 M  |  RVol: 225x  |  Vol: 178 M  |  Reg SHO  |  PR+⬏
+15:34  ↗  ACDC  < $4  ~  :flag_us:  |  Float: 11.1 M  |  IO: 8.44%  |  MC: 599 M  |  SI: 38.4%
+2 days ago  SEC  Form 4 - Link
+2 days ago  PR  ProFrac Holding Corp. and Seismos to Introduce Supervised and Unsupervised Closed Loop Fracturing Across All U.S. Basins - Link
+FIGXW #4 top-gainer +54.9% - 346,659 vol
+
+
+ — 8/18/25, 1:51 PM
+15:51  ↑  MTNB  < $2  ~  :flag_us:  |  Float: 4.6 M  |  IO: 5.62%  |  MC: 7.9 M
+2 days ago  SEC  Form 8-K - Link
+
+ — 8/18/25, 1:56 PM
+$CELZ Creative Medical Technologies will be issued US patent number 12,391,925 tomorrow titled "PREVENTION AND/OR TREATMENT OF TYPE 1 DIABETES BY AUGMENTATION OF MYELOID SUPPRESSOR CELL ACTIVITY". https://t.co/PC9CF9nsTn
+- Tweet Link
+PatentAlerts4
+
+ — 8/18/25, 1:57 PM
+$CELZ Tomorrow Creative Medical Technologies will be granted U.S. Patent No. 12,391,925 titled “Prevention and/or Treatment of Type 1 Diabetes by Augmentation of Myeloid Suppressor Cell Activity.”
+https://t.co/1CwP7MiSJN https://t.co/zSQzjG6MkT
+- Tweet Link
+
+
+ — 8/18/25, 1:57 PM
+15:57  ↑  CELZ  < $4  ·  1  NHOD  ~  :flag_us:  |  Float: 2.5 M  |  RVol: 2.2x
+
+
+ — 8/18/25, 2:00 PM
+Market Close
+
+
+
+ — 8/18/25, 2:00 PM
+16:00  ↑  WHLR  < $3  ·  1  ~  :flag_us:  |  Float: 1.3 M  |  RVol: 325x  |  High CTB
+16:00  ↑  WHLR  < $3  26%  ·  2  NHOD  ~  :flag_us:  |  Float: 1.3 M  |  RVol: 500x  |  Vol: 412 k  |  High CTB
+
+
+ — 8/18/25, 2:01 PM
+IBIO - 2 days ago
+iBio Announces Proposed Public Offering
+Link
+
+
+ — 8/18/25, 2:01 PM
+16:01  ↑  ADAP  < $.10c  26%  ·  12  NSH  ~  :flag_gb:  |  Float: 238 M  |  RVol: 60x  |  Vol: 496 M
+16:02  ↑  XPON  < $2  6%  ·  3  NSH  ~  :flag_us:  |  Float: 3.4 M  |  RVol: 25x  |  Vol: 5.9 M  |  High CTB  |  Theme:  Lithium
+16:04  ↑  WHLR  < $3  42%  ·  3  NHOD  ~  :flag_us:  |  Float: 1.3 M  |  RVol: 2,500x  |  Vol: 1.0 M  |  High CTB
+ - PR - Spike
+
+ — 8/18/25, 2:05 PM
+LIDR  < $3  - AEye and Black Sesame Technologies Sign Strategic Cooperation Agreement to Advance Autonomous Safety in China - Link  ~  :flag_us:  |  Float: 36.4 M  |  MC: 102 M
+ - PR ↓ DROP
+
+ — 8/18/25, 2:06 PM
+EVH  < $9  - Evolent Health, Inc. Announces Proposed Offering of $140.0 Million of Convertible Senior Notes Due 2031 to Repurchase Existing Notes and Class A Common Stock - Link  ~  :flag_us:  |  Float: 114 M  |  MC: 1.1 B  |  SI: 16.5%
+
+
+ — 8/18/25, 2:08 PM
+16:08  ↑  LIDR  < $4  28%  ·  2  NHOD  ~  :flag_us:  |  Float: 36.4 M  |  RVol: 125x  |  Vol: 3.7 M  |  PR+⬏
+16:09  ↑  PN  < $2  ·  1  NHOD  ~  :flag_cn:  |  Float: 10.3 M  |  RVol: 2,600x
+ - PR ↓ DROP
+
+ — 8/18/25, 2:10 PM
+EAF  < $2  - GrafTech Announces 1-for-10 Reverse Stock Split of Common Stock - Link  ~  :flag_us:  |  Float: 179 M  |  MC: 323 M
+
+
+ — 8/18/25, 2:10 PM
+16:10  ↑  LASE  < $3  ~  :flag_us:  |  Float: 5.5 M  |  IO: 3.55%  |  MC: 35.4 M
+2 days ago  PR  Laser Photonics Reports Q2 2025 Revenue Growth of 317% Year-Over-Year - Link
+
+
+ — 8/18/25, 2:10 PM
+LASE
+16:10  28.0%  91.5k vol
+
+
+ — 8/18/25, 2:11 PM
+16:11  ↑  LASE  < $4  37%  ·  2  NHOD  ~  :flag_us:  |  Float: 5.5 M  |  RVol: 375x  |  Vol: 173 k  |  PR⬏
+16:12  ↑  PN  < $2  20%  ·  2  NHOD  ~  :flag_cn:  |  Float: 10.3 M  |  RVol: 2,500x  |  Vol: 503 k
+
+
+ — 8/18/25, 2:13 PM
+PN
+16:13  29.0%  557k vol
+
+
+ — 8/18/25, 2:13 PM
+16:13  ↑  PN  < $2  41%  ·  3  NHOD  ~  :flag_cn:  |  Float: 10.3 M  |  RVol: 3,900x  |  Vol: 558 k
+16:13  ↑  API  < $5  ·  1  NHOD  ~  :flag_cn:  |  Float: 72.0 M  |  RVol: 450x
+ - PR - Spike
+
+ — 8/18/25, 2:15 PM
+IOVA  < $3  - Iovance's Amtagvi® (lifileucel) Receives Health Canada roval for Advanced Melanoma - Link  ~  :flag_us:  |  Float: 293 M  |  MC: 895 M  |  SI: 23.1%
+
+
+ — 8/18/25, 2:15 PM
+16:15  ↑  BSLK  < $9  ~  :flag_us:  |  Float: 1.4 M  |  IO: 15.30%  |  MC: 16.4 M
+2 days ago  SEC  Form SCHEDULE 13D/A - Link
+16:16  ↑  LASE  < $4  40%  ·  3  NHOD  ~  :flag_us:  |  Float: 5.5 M  |  RVol: 1,800x  |  Vol: 830 k  |  PR⬏
+16:19  ↗  IOVA  < $3  4%  ·  2  NHOD  ~  :flag_us:  |  Float: 293 M  |  RVol: 25x  |  Vol: 7.4 M  |  SI: 23.1%  |  PR⬏
+
+
+ — 8/18/25, 2:23 PM
+16:23  ↑  LASE  < $4  51%  ·  4  NHOD  ~  :flag_us:  |  Float: 5.5 M  |  RVol: 3,300x  |  Vol: 2.1 M  |  PR⬏
+ - PR - Spike
+
+ — 8/18/25, 2:30 PM
+GTI  < $.10c  - Graphjet to collaborate with Universiti Kebangsaan Malaysia for the development of thermal management material using graphite - Link  ~  :flag_my:  |  Float: 46.2 M  |  MC: 13.2 M  |  SI: 18.3%
+
+
+ — 8/18/25, 2:30 PM
+GTI
+16:30  19.0%  3.8M vol
+
+
+ — 8/18/25, 2:30 PM
+16:30  ↑  WGRX  < $1  45%  ·  7  NSH  ~  :flag_us:  |  Float: 10.5 M  |  RVol: 275x  |  Vol: 89.1 M
+
+
+ — 8/18/25, 2:32 PM
+GTI
+16:32  37.2%  5.5M vol
+
+
+ — 8/18/25, 2:32 PM
+16:32  ↑  IVVD  < $1  ~  :flag_us:  |  Float: 76.3 M  |  IO: 39.54%  |  MC: 69.8 M
+2 days ago  PR  Invivyd Announces Continued Neutralizing Activity of PEMGARDA® (pemivibart) and VYD2311 Against Currently Dominant SARS-CoV-2 Variant XFG ("Stratus") - Link
+
+
+ — 8/18/25, 2:33 PM
+GTI
+16:33  56.0%  8.0M vol
+
+
+ — 8/18/25, 2:33 PM
+GTI #3 top-gainer +57.3% - 8,162,087 vol  ~  PR
+16:38  ↑  WALD  < $3  ·  1  NHOD  ~  :flag_us:  |  Float: 13.9 M  |  RVol: 250x
+
+
+ — 8/18/25, 2:52 PM
+16:52  ↗  ALTS  < $7  ~  :flag_us:  |  Float: 105 M  |  IO: 1.58%  |  MC: 744 M
+2 days ago  SEC  Form SCHEDULE 13G - Link
+DeItaone
+
+ — 8/18/25, 3:06 PM
+TRUMP ROVAL RATING HOLDS AT 40%, MATCHING TERM LOW, REUTERS/IPSOS POLL FINDS
+- Tweet Link
+
+
+ — 8/18/25, 3:16 PM
+17:16  ↑  WALD  < $3  43%  ·  2  test  ~  :flag_us:  |  Float: 13.9 M  |  RVol: 6,400x  |  Vol: 1.2 M
+17:16  SEC  BTAI - Form 424B5 - Link
+
+
+ — 8/18/25, 3:29 PM
+17:29  SEC  AIRE - Form S-1 - Link
+LASE #4 top-gainer +51.8% - 6,077,350 vol  ~  PR
+DeItaone
+
+ — 8/18/25, 3:33 PM
+UKRAINE'S AIR FORCE SAYS RUSSIAN STRATEGIC BOMBERS TAKE OFF FOR POSSIBLE ATTACK ON UKRAINE
+- Tweet Link
+
+
+ — 8/18/25, 3:45 PM
+17:45  ↗  LASE  < $5  65%  ·  5  3 green bars 5m  ~  :flag_us:  |  Float: 5.5 M  |  RVol: 2,500x  |  Vol: 6.9 M  |  PR⬏
+17:47  ↑  PLYM  < $20  ~  :flag_us:  |  Float: 38.8 M  |  IO: 99.14%  |  MC: 659 M
+2 days ago  SEC  Form SCHEDULE 13D - Link
+
+
+ — 8/18/25, 3:57 PM
+17:57  ↗  ADD  < $.10c  ~  :flag_us:  |  Float: 28.1 M  |  IO: 0.48%  |  MC: 2.6 M  |  High CTB
+2 days ago  SEC  Form 6-K - Link
+
+
+ — 8/18/25, 3:58 PM
+ADD
+17:58  8.9%  22.7M vol
+
+
+ — 8/18/25, 3:59 PM
+17:59  ↑  ADD  < $.15c  12%  ·  2  NHOD  ~  :flag_us:  |  Float: 28.1 M  |  RVol: 100x  |  Vol: 24.0 M  |  High CTB  |  Theme:  NFT  |  SEC⬏
+DeItaone
+
+ — 8/18/25, 4:07 PM
+TRUMP: THIS WAS A VERY GOOD, EARLY STEP FOR A WAR THAT HAS BEEN GOING ON FOR ALMOST FOUR YEARS.
+- Tweet Link
+
+
+ — 8/18/25, 5:00 PM
+Halted 🤚 for News Pending
+OPT - Opthea Provides Corporate Update
+Link
+
+
+ — 8/18/25, 5:02 PM
+19:02  ↑  TGNA  < $23  ·  1  NHOD  ~  :flag_us:  |  Float: 159 M  |  RVol: 2.6x
+faststocknewss
+
+ — 8/18/25, 5:04 PM
+TV-STATION OWNER SINCLAIR PROPOSES MERGER WITH TEGNA- WSJ $TGNA $SBGI
+- Tweet Link
+
+
+ — 8/18/25, 5:07 PM
+19:07  ↑  ADD  < $.15c  19%  ·  3  NHOD  ~  :flag_us:  |  Float: 28.1 M  |  RVol: 400x  |  Vol: 42.4 M  |  High CTB  |  Theme:  NFT  |  SEC⬏
+19:12  ↑  LVRO  < $3  ·  1  NHOD  ~  :flag_br:  |  Float: 6.5 M  |  RVol: 175x  |  High CTB
+
+
+ — 8/18/25, 5:25 PM
+19:25  ↗  BTAI  < $6  -5%  ·  3  3 green bars 5m  ~  :flag_us:  |  Float: 13.2 M  |  RVol: 17x  |  Vol: 35.7 M  |  High CTB
+2 days ago  SEC  Form 424B5 - Link
+2 days ago  SEC  Form 8-K - Link
+2 days ago  SEC  Form 8-K - Link
+2 days ago  PR  BioXcel Therapeutics Announces Positive FDA Pre-sNDA Meeting Comments for sNDA Submission for BXCL501 in Agitation Associated with Bipolar Disorders or Schizophrenia - Link
+
+
+ — 8/18/25, 5:50 PM
+19:50:00  CRGX  Halted  |  News Pending  →  $4.52 ~ 6.1 M vol 
+19:50:00  LNZA  Halted  |  News Pending  →  $0.2245 ~ 2.3 M vol 
+
